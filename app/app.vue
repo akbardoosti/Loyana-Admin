@@ -13,7 +13,8 @@ useHead({
     { rel: 'icon', href: '/favicon.ico' }
   ],
   htmlAttrs: {
-    lang: 'en'
+    lang: 'fa',
+    dir: 'rtl'
   }
 })
 
