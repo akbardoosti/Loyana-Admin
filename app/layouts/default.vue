@@ -153,7 +153,7 @@ onMounted(async () => {
       </template>
     </UDashboardSidebar>
 
-    <UDashboardSearch :groups="groups" />
+    <UDashboardSearch :groups="groups" placeholder="جستجو..." />
 
     <slot />
 

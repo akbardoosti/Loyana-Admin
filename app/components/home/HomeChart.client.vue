@@ -37,7 +37,13 @@ const y = (d: DataRecord) => d.amount
 
 const total = computed(() => data.value.reduce((acc: number, { amount }) => acc + amount, 0))
 
-const formatNumber = new Intl.NumberFormat('en', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format
+const formatNumber = (value: number) => {
+  return new Intl.NumberFormat('fa-IR', {
+    style: 'currency',
+    currency: 'IRR',
+    maximumFractionDigits: 0
+  }).format(value).replace('ریال', 'تومان')
+}
 
 const formatDate = (date: Date): string => {
   return ({
@@ -63,7 +69,7 @@ const template = (d: DataRecord) => `${formatDate(d.date)}: ${formatNumber(d.amo
     <template #header>
       <div>
         <p class="text-xs text-muted uppercase mb-1.5">
-          Revenue
+          درآمد
         </p>
         <p class="text-3xl text-highlighted font-semibold">
           {{ formatNumber(total) }}

@@ -7,11 +7,11 @@ const props = defineProps<{
 }>()
 
 function formatCurrency(value: number): string {
-  return value.toLocaleString('en-US', {
+  return value.toLocaleString('fa-IR', {
     style: 'currency',
-    currency: 'USD',
+    currency: 'IRR',
     maximumFractionDigits: 0
-  })
+  }).replace('ریال', 'تومان')
 }
 
 const baseStats = [{
