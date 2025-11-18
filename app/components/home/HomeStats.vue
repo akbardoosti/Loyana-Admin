@@ -7,29 +7,29 @@ const props = defineProps<{
 }>()
 
 function formatCurrency(value: number): string {
-  return value.toLocaleString('en-US', {
+  return value.toLocaleString('fa-IR', {
     style: 'currency',
-    currency: 'USD',
+    currency: 'IRR',
     maximumFractionDigits: 0
-  })
+  }).replace('ریال', 'تومان')
 }
 
 const baseStats = [{
-  title: 'Customers',
+  title: 'مشتریان',
   icon: 'i-lucide-users',
   minValue: 400,
   maxValue: 1000,
   minVariation: -15,
   maxVariation: 25
 }, {
-  title: 'Conversions',
+  title: 'تبدیل‌ها',
   icon: 'i-lucide-chart-pie',
   minValue: 1000,
   maxValue: 2000,
   minVariation: -10,
   maxVariation: 20
 }, {
-  title: 'Revenue',
+  title: 'درآمد',
   icon: 'i-lucide-circle-dollar-sign',
   minValue: 200000,
   maxValue: 500000,
@@ -37,7 +37,7 @@ const baseStats = [{
   maxVariation: 30,
   formatter: formatCurrency
 }, {
-  title: 'Orders',
+  title: 'سفارش‌ها',
   icon: 'i-lucide-shopping-cart',
   minValue: 100,
   maxValue: 300,

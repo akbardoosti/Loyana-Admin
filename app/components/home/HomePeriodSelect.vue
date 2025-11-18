@@ -41,9 +41,11 @@ watch(periods, () => {
 <template>
   <USelect
     v-model="model"
-    :items="periods"
+    :items="periods.map(p => ({ value: p, label: { daily: 'روزانه', weekly: 'هفتگی', monthly: 'ماهانه' }[p] }))"
+    value-attribute="value"
+    option-attribute="label"
     variant="ghost"
     class="data-[state=open]:bg-elevated"
-    :ui="{ value: 'capitalize', itemLabel: 'capitalize', trailingIcon: 'group-data-[state=open]:rotate-180 transition-transform duration-200' }"
+    :ui="{ trailingIcon: 'group-data-[state=open]:rotate-180 transition-transform duration-200' }"
   />
 </template>

@@ -12,7 +12,7 @@ const colors = ['red', 'orange', 'amber', 'yellow', 'lime', 'green', 'emerald', 
 const neutrals = ['slate', 'gray', 'zinc', 'neutral', 'stone']
 
 const user = ref({
-  name: 'Benjamin Canac',
+  name: 'بنیامین کاناک',
   avatar: {
     src: 'https://github.com/benjamincanac.png',
     alt: 'Benjamin Canac'
@@ -24,20 +24,20 @@ const items = computed<DropdownMenuItem[][]>(() => ([[{
   label: user.value.name,
   avatar: user.value.avatar
 }], [{
-  label: 'Profile',
+  label: 'پروفایل',
   icon: 'i-lucide-user'
 }, {
-  label: 'Billing',
+  label: 'صورتحساب',
   icon: 'i-lucide-credit-card'
 }, {
-  label: 'Settings',
+  label: 'تنظیمات',
   icon: 'i-lucide-settings',
   to: '/settings'
 }], [{
-  label: 'Theme',
+  label: 'پوسته',
   icon: 'i-lucide-palette',
   children: [{
-    label: 'Primary',
+    label: 'اصلی',
     slot: 'chip',
     chip: appConfig.ui.colors.primary,
     content: {
@@ -57,7 +57,7 @@ const items = computed<DropdownMenuItem[][]>(() => ([[{
       }
     }))
   }, {
-    label: 'Neutral',
+    label: 'خنثی',
     slot: 'chip',
     chip: appConfig.ui.colors.neutral === 'neutral' ? 'old-neutral' : appConfig.ui.colors.neutral,
     content: {
@@ -78,10 +78,10 @@ const items = computed<DropdownMenuItem[][]>(() => ([[{
     }))
   }]
 }, {
-  label: 'Appearance',
+  label: 'ظاهر',
   icon: 'i-lucide-sun-moon',
   children: [{
-    label: 'Light',
+    label: 'روشن',
     icon: 'i-lucide-sun',
     type: 'checkbox',
     checked: colorMode.value === 'light',
@@ -91,7 +91,7 @@ const items = computed<DropdownMenuItem[][]>(() => ([[{
       colorMode.preference = 'light'
     }
   }, {
-    label: 'Dark',
+    label: 'تیره',
     icon: 'i-lucide-moon',
     type: 'checkbox',
     checked: colorMode.value === 'dark',
@@ -105,48 +105,48 @@ const items = computed<DropdownMenuItem[][]>(() => ([[{
     }
   }]
 }], [{
-  label: 'Templates',
+  label: 'قالب‌ها',
   icon: 'i-lucide-layout-template',
   children: [{
-    label: 'Starter',
+    label: 'استارتر',
     to: 'https://starter-template.nuxt.dev/'
   }, {
-    label: 'Landing',
+    label: 'لندینگ',
     to: 'https://landing-template.nuxt.dev/'
   }, {
-    label: 'Docs',
+    label: 'مستندات',
     to: 'https://docs-template.nuxt.dev/'
   }, {
     label: 'SaaS',
     to: 'https://saas-template.nuxt.dev/'
   }, {
-    label: 'Dashboard',
+    label: 'داشبورد',
     to: 'https://dashboard-template.nuxt.dev/',
     color: 'primary',
     checked: true,
     type: 'checkbox'
   }, {
-    label: 'Chat',
+    label: 'چت',
     to: 'https://chat-template.nuxt.dev/'
   }, {
-    label: 'Portfolio',
+    label: 'نمونه کار',
     to: 'https://portfolio-template.nuxt.dev/'
   }, {
-    label: 'Changelog',
+    label: 'گزارش تغییرات',
     to: 'https://changelog-template.nuxt.dev/'
   }]
 }], [{
-  label: 'Documentation',
+  label: 'مستندات',
   icon: 'i-lucide-book-open',
   to: 'https://ui.nuxt.com/docs/getting-started/installation/nuxt',
   target: '_blank'
 }, {
-  label: 'GitHub repository',
+  label: 'مخزن گیت‌هاب',
   icon: 'i-simple-icons-github',
   to: 'https://github.com/nuxt-ui-templates/dashboard',
   target: '_blank'
 }, {
-  label: 'Log out',
+  label: 'خروج',
   icon: 'i-lucide-log-out'
 }]]))
 </script>
